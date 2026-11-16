@@ -16,8 +16,9 @@ gcc -Wall optimized.c -o optimized
 .\optimized
 ```
 
-```
+
 Each run tests 1,000, 5,000, and 10,000 objects.
+
 
 ```
 1..5 | % { .\baseline }
