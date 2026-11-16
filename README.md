@@ -17,7 +17,7 @@ gcc -Wall optimized.c -o optimized
 ```
 
 
-Each run tests 1,000, 5,000, and 10,000 objects.
+Each run 5 tests 1,000, 5,000, and 10,000 objects.
 
 
 ```
