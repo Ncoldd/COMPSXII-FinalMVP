@@ -4,8 +4,10 @@
 
 #define WORLD 1000.0f
 #define FRAMES 10
-#define CELL 10.0f   // >= max center distance two objects can collide at
-#define GRID 101     // 0..1000 in cells of 10, +1 so x = 1000 still fits
+// >= max center distance two objects can collide at
+#define CELL 10.0f   
+// 0..1000 in cells of 10, +1 so x = 1000 still fits
+#define GRID 101   
 
 // struct of arrays, same as before
 typedef struct {
@@ -158,6 +160,7 @@ static void run_test(int n) {
     clock_t start = clock();
     for (int f = 0; f < FRAMES; f++) {
         move_objects(&o, n);
+        // rebuilt every frame because objects move;
         build_grid(&o, &g, n);   // grid build is timed
         total += count_collisions(&o, &g, n);
     }
@@ -171,7 +174,7 @@ static void run_test(int n) {
 }
 
 int main(void) {
-    int sizes[] = {1000, 5000, 10000};
-    for (int i = 0; i < 3; i++) run_test(sizes[i]);
+    int sizes[] = {1000, 5000, 10000, 20000};
+    for (int i = 0; i < 4; i++) run_test(sizes[i]);
     return 0;
 }

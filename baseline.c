@@ -122,7 +122,7 @@ static void run_test(int n) {
 }
 
 int main(void) {
-    int sizes[] = {1000, 5000, 10000};
-    for (int i = 0; i < 3; i++) run_test(sizes[i]); 
+    int sizes[] = {1000, 5000, 10000, 20000};
+    for (int i = 0; i < 4; i++) run_test(sizes[i]); 
 }
 
